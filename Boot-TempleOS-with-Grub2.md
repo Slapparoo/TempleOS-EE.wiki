@@ -22,11 +22,10 @@ First of all edit the grub defaults so the menu shows at startup
 
 Edit /etc/defaults/grub
 change the following lines:
-
-`#GRUB_TIMEOUT_STYLE=hidden`
-
-`GRUB_TIMEOUT=10`
-
+```
+#GRUB_TIMEOUT_STYLE=hidden
+GRUB_TIMEOUT=10
+```
 Edit /etc/grub.d/40_custom
 
 40_custom is where custom menu entries are added to grub. Add menu entries for the number of TempleOS partitions you have installed. The key part is getting the partition correct in Grub the partitions a 1 based as opposed to 0 based, so if TempleOS is installed on the first partition on the first harddrive the entry will be root=(hd0,1), the second partition on the first drive will be root=(hd0,2).
@@ -34,22 +33,17 @@ Edit /etc/grub.d/40_custom
 For the senario below TempleOS is installed on c drive and d drive which are the 1st and second partitions on the harddrive
 
 Add the following lines which will creat e2 menu entries:
+```
+menuentry "TempleOS C" {
+  set root=(hd0,1)
+  chainloader +1
+}
 
-`menuentry "TempleOS C" {`
-
-  `set root=(hd0,1)`
-
-  `chainloader +1`
-
-`}`
-
-`menuentry "TempleOS D" {`
-
-  `set root=(hd0,2)`
-
-  `chainloader +1`
-
-`}`
+menuentry "TempleOS D" {
+  set root=(hd0,2)
+  chainloader +1
+}
+```
 
 run `sudo update-grub`
 
