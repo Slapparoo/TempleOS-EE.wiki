@@ -42,3 +42,19 @@ change it to something else like
 Reboot; 
 
 to restart
+
+## Stop the blinking
+
+```
+Ed("/Adam/DolDoc/DocRecalc.HC");
+```
+Goto line 916
+```
+<ctrl>+g
+```
+916
+<esc>
+
+// Comment out the case DOCT_BLINK: block (six lines) 
+hit <esc> a few times to save and exit
+Reboot;
