@@ -6,7 +6,7 @@ Some basic key combos
 ```
 <alt><shift>+a Close the auto complete window
 <alt>+a open the auto complete window
-<ctrl>+m Maximise window
+<alt>+m Maximise window
 <ctrl><alt>+n Next Window
 <ctrl>+d file manager
 F1 Help
