@@ -2,7 +2,7 @@
 
 A couple of tasks that you can perform to customise the system
 
-Some basic key combos
+## Some basic key combos
 ```
 <alt><shift>+a Close the auto complete window
 <alt>+a open the auto complete window
@@ -18,6 +18,17 @@ Scroll up and down with the cursor keys
 <ctrl><alt>+x close window
 
 F5 Compile and run
+```
+## Editing Key combos
+```
+<ctrl>+<cursor right> end of line
+<ctrl>+<cursor left> start of line
+<shift>+<cursor keys> highlight text
+<ctrl>+<insert> copy
+<shift>+<insert> paste
+<ctrl>+f find - enter search term - <esc> to action
+<ctrl>+g goto line number
+<ctrl>+l text formatting menu (<space> on the abort at the bottom to exit without making a selection)
 ```
 
 ## Change the Autocomplete standby text
