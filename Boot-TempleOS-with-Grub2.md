@@ -2,7 +2,7 @@
 
 Setup a dual boot so you can have TempleOS installed on a partition and Linux on another, this works on both physical hardware and inside a Virtual Machine.
 
-On the physical disk you can have one or two FAT32 partitions where TempleOS is installed and other partitions for Linux etc.
+On the physical/virtual disk you can have one or two FAT32 partitions where TempleOS is installed and other partitions for Linux etc.
 
 When TempleOS is installed it creates a Bootable partition very similar to DOS, windows 95, 98 and several other OS's so booting using Grub is a simple configuration.
 
