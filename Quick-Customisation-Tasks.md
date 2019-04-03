@@ -29,6 +29,7 @@ F5 Compile and run
 <ctrl>+f find - enter search term - <esc> to action
 <ctrl>+g goto line number
 <ctrl>+l text formatting menu (<space> on the abort at the bottom to exit without making a selection)
+<ctrl>+t toggle text raw/formatting
 ```
 
 ## Change the Autocomplete standby text
