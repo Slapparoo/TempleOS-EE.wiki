@@ -37,3 +37,8 @@ while the autocomplete menu is present you can get help about all key code combi
 <alt><shift>
 <ctrl><alt><shift>
 ```
+
+To Get list the full key map enter the following at the command prompt
+```
+KeyMap;
+```
