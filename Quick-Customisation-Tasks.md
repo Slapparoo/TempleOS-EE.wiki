@@ -39,7 +39,7 @@ Ed("/Doc/StandBy.DD');
 
 This is the Text that is presented in the Autocomplete window when it is in "Standby"
 
-Change the items the text then hit esc to save
+Change the items the text then hit `<esc>` to save
 
 ## Change the default system colours
 ```
@@ -51,7 +51,7 @@ Find the Red in CBGR48
 change it to something else like
 `0x555577779999`
  hit `<Esc>` a few times
-Reboot; 
+`Reboot; `
 
 to restart
 
@@ -65,8 +65,8 @@ Goto line 916
 <ctrl>+g
 ```
 916
-<esc>
+`<Esc>`
 
 // Comment out the case DOCT_BLINK: block (six lines) 
-hit <esc> a few times to save and exit
-Reboot;
+hit `<Esc>` a few times to save and exit
+`Reboot;`
