@@ -1,6 +1,44 @@
 # Quick Customisation Tasks
 
 A couple of tasks that you can perform to customise the system
-Edit /Doc/StandBy.DD
+
+Some basic key combos
+```
+<alt><shift>+a Close the auto complete window
+<alt>+a open the auto complete window
+<ctrl>+m Maximise window
+<ctrl><alt>+n Next Window
+<ctrl>+d file manager
+F1 Help
+
+Scroll up and down with the cursor keys
+<space> over a file or directory to open
+<esc> save and exit file
+<ctrl><alt>+t New Window
+<ctrl><alt>+x close window
+
+F5 Compile and run
+```
+
+## Change the Autocomplete standby text
+```
+Ed("/Doc/StandBy.DD');
+```
 
 This is the Text that is presented in the Autocomplete window when it is in "Standby"
+
+Change the items the text then hit esc to save
+
+## Change the default system colours
+```
+Ed("/Adam/Gr/GrPalette.HC");
+```
+Find the Red in CBGR48
+`0xAAAA00000000`
+
+change it to something else like
+`0x555577779999`
+ hit `<Esc>` a few times
+Reboot; 
+
+to restart
