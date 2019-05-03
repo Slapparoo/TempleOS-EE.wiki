@@ -12,11 +12,11 @@ I have only done this in Ubuntu but it should be similar for all Linux based sys
 
 ## Summary
 the process outline is thus:
-
+```
 Edit /etc/defaults/grub
 Edit /etc/grub.d/40_custom
 run update-grub
-
+```
 ## Configure Grub2
 First of all edit the grub defaults so the menu shows at startup
 
@@ -32,7 +32,7 @@ Edit /etc/grub.d/40_custom
 
 For the senario below TempleOS is installed on c drive and d drive which are the 1st and second partitions on the harddrive
 
-Add the following lines which will creat e2 menu entries:
+Add the following lines which will create 2 menu entries:
 ```
 menuentry "TempleOS C" {
   set root=(hd0,1)
