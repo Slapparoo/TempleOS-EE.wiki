@@ -1,5 +1,7 @@
 # Boot TempleOS with Grub2
 
+[GRUB loader screen shot](https://drive.google.com/file/d/1-H35StttSM6BftvWMi9pPb6OXslKl48X/preview)
+
 Setup a dual boot so you can have TempleOS installed on a partition and Linux on another, this works on both physical hardware and inside a Virtual Machine.
 
 On the physical/virtual disk you can have one or two FAT32 partitions where TempleOS is installed and other partitions for Linux etc.
