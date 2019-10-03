@@ -47,3 +47,9 @@ KeyMap;
 When the auto complete window is open you can navigate into code, when the curser is at the end of a function name and the function name appears in the autocomplete window press `<ctrl><shift><f(#)>` and you will navigate into the source file to the line where the function is declared.
 
 So if it type `Ed` at the command prompt with the Autocomplete window open, ed appears as the second item in the list as `F02 Ed` if I press `<ctrl><shift><F2>` I navigate to the Ed function declaration.
+
+Which is the same as:
+```
+Man("Ed");
+```
+which will navigate you to the source code definition of the Ed method.
