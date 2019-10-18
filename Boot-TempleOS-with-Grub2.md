@@ -15,6 +15,12 @@ I have only done this in Ubuntu but it should be similar for all Linux based sys
 ## Summary
 the process outline is thus:
 ```
+3 disk partitions (probably 4 one swap) in virtualBox allocate around 14Gb Disk space
+partition 1 FAT32 400Mb
+partition 2 FAT32 400Mb
+partition 3 EXT4  ~12Gb
+partition 4 SWAP  some space
+
 Edit /etc/defaults/grub
 Edit /etc/grub.d/40_custom
 run update-grub
