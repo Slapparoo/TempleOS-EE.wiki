@@ -15,6 +15,8 @@ I have only done this in Ubuntu but it should be similar for all Linux based sys
 ## Summary
 the process outline is thus:
 ```
+
+Perform an install on linux with following disk partions
 3 disk partitions (probably 4 one swap) in virtualBox allocate around 14Gb Disk space
 partition 1 FAT32 400Mb (tosc)
 partition 2 FAT32 400Mb (tosd)
