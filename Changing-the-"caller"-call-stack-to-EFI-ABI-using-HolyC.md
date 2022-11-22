@@ -17,7 +17,7 @@ Creating a generic Wrapper method so inside HolyC we call the Wrapper with a poi
 
 ## Implementation
 One of the really good features about HolyC is you can nominate the CPU register you want a variable or parameter to be stored in.
-declaring a varaibale to use a register `<TYPE> reg <Register> [variable name];` (also interestingly you don't require a name for varibales).
+declaring a varaibale to use a register `<TYPE> [reg <Register>] [variable name];` (also interestingly you don't require a name for variables).
 
 In our case we want the parameters to be bound to specific CPU registers so we can deplare the method as such. so the following code will bind parameter 1 to RCX, param 2 to RDX etc, then we use our single line of asm with is call (which pretty much does what it says on the tin and makes a call to another method).
 
