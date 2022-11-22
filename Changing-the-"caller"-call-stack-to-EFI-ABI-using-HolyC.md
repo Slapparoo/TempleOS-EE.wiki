@@ -1,4 +1,4 @@
-# Changing the "caller" call stack in using HolyC 
+# Changing the "caller" call stack in HolyC 
 
 ## Overview
 TempleOS's native call stack is method parameters are passed on the stack, so when calling a method written in HolyC parameters are pushed on the stack, prior to call then accessed within the method by the offset into the stack.
